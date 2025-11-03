@@ -1,0 +1,20 @@
+{
+  "name": "ConnectU",
+  "description": "",
+  "tags": [],
+  "metadata": {
+    "createdAt": 1762124029214,
+    "lastStartedAt": 1762124153600,
+    "lastDatabasesRefresh": 1762124158026,
+    "databases": [
+      {
+        "databaseName": "neo4j"
+      },
+      {
+        "databaseName": "system"
+      }
+    ]
+  },
+  "id": "a26ad180-52ff-4b24-8e3a-d5f086f43e92",
+  "isCustomPathInstallation": false
+}

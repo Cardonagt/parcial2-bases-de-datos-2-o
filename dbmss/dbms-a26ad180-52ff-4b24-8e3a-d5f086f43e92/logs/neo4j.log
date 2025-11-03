@@ -1,0 +1,39 @@
+2025-11-02 22:53:54.213+0000 INFO  Logging config in use: File 'C:\Users\William Cardona\.Neo4jDesktop2\Data\dbmss\dbms-a26ad180-52ff-4b24-8e3a-d5f086f43e92\conf\user-logs.xml'
+2025-11-02 22:53:54.223+0000 INFO  The license agreement was accepted with environment variable NEO4J_ACCEPT_LICENSE_AGREEMENT=yes when the Software was started.
+
+
+2025-11-02 22:53:54.413+0000 INFO  Starting...
+2025-11-02 22:53:56.911+0000 INFO  ======== Neo4j 2025.10.1 ========
+2025-11-02 22:53:57.072+0000 INFO  This instance is ServerId{e6e900c1} (e6e900c1-7c91-4e48-9a5e-9fc00f2b6614)
+2025-11-02 22:53:57.847+0000 INFO  Resolved endpoints with LIST{endpoints:'[localhost:6000]'} to '[localhost:6000]'
+2025-11-02 22:53:57.960+0000 INFO  Resolved endpoints with LIST{endpoints:'[localhost:6000]'} to '[localhost:6000]'
+2025-11-02 22:54:00.172+0000 INFO  Default database 'neo4j' is created
+2025-11-02 22:54:00.629+0000 INFO  Sending metrics to CSV file at C:\Users\William Cardona\.Neo4jDesktop2\Data\dbmss\dbms-a26ad180-52ff-4b24-8e3a-d5f086f43e92\metrics
+2025-11-02 22:54:00.659+0000 INFO  Anonymous Usage Data is being sent to Neo4j, see https://neo4j.com/docs/usage-data/
+2025-11-02 22:54:00.667+0000 INFO  Bolt enabled on localhost:7687.
+2025-11-02 22:54:00.669+0000 INFO  Bolt (Routing) enabled on localhost:7688.
+2025-11-02 22:54:01.724+0000 INFO  HTTP enabled on localhost:7474.
+2025-11-02 22:54:01.724+0000 INFO  Remote interface available at http://localhost:7474/
+2025-11-02 22:54:01.727+0000 INFO  id: F019EF53E2DCC88C412B9224938176D43FED79C0A4A2ED5469F9389897014728
+2025-11-02 22:54:01.727+0000 INFO  name: system
+2025-11-02 22:54:01.727+0000 INFO  creationDate: 2025-11-02T22:53:58.739Z
+2025-11-02 22:54:01.727+0000 INFO  Started.
+2025-11-02 22:55:55.567+0000 INFO  Logging config in use: File 'C:\Users\William Cardona\.Neo4jDesktop2\Data\dbmss\dbms-a26ad180-52ff-4b24-8e3a-d5f086f43e92\conf\user-logs.xml'
+2025-11-02 22:55:55.580+0000 INFO  The license agreement was accepted with environment variable NEO4J_ACCEPT_LICENSE_AGREEMENT=yes when the Software was started.
+
+
+2025-11-02 22:55:55.822+0000 INFO  Starting...
+2025-11-02 22:55:58.547+0000 INFO  ======== Neo4j 2025.10.1 ========
+2025-11-02 22:55:58.703+0000 INFO  This instance is ServerId{e6e900c1} (e6e900c1-7c91-4e48-9a5e-9fc00f2b6614)
+2025-11-02 22:55:59.317+0000 INFO  Resolved endpoints with LIST{endpoints:'[localhost:6000]'} to '[localhost:6000]'
+2025-11-02 22:55:59.421+0000 INFO  Resolved endpoints with LIST{endpoints:'[localhost:6000]'} to '[localhost:6000]'
+2025-11-02 22:56:02.598+0000 INFO  Sending metrics to CSV file at C:\Users\William Cardona\.Neo4jDesktop2\Data\dbmss\dbms-a26ad180-52ff-4b24-8e3a-d5f086f43e92\metrics
+2025-11-02 22:56:02.625+0000 INFO  Anonymous Usage Data is being sent to Neo4j, see https://neo4j.com/docs/usage-data/
+2025-11-02 22:56:02.633+0000 INFO  Bolt enabled on localhost:7687.
+2025-11-02 22:56:02.635+0000 INFO  Bolt (Routing) enabled on localhost:7688.
+2025-11-02 22:56:03.611+0000 INFO  HTTP enabled on localhost:7474.
+2025-11-02 22:56:03.612+0000 INFO  Remote interface available at http://localhost:7474/
+2025-11-02 22:56:03.616+0000 INFO  id: F019EF53E2DCC88C412B9224938176D43FED79C0A4A2ED5469F9389897014728
+2025-11-02 22:56:03.616+0000 INFO  name: system
+2025-11-02 22:56:03.616+0000 INFO  creationDate: 2025-11-02T22:53:58.739Z
+2025-11-02 22:56:03.617+0000 INFO  Started.
